@@ -6,3 +6,6 @@ Section: A
 Branch: Computer Science Engineering
 Year of Admission: 2024
 College Name: GCE
+SSLC: STMES
+PUC: Ghousia Pre-University College
+UG Degree: B.E 2nd Year
